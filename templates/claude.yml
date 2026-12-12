@@ -1,4 +1,4 @@
-# edison-claude-workflow v3
+# edison-claude-workflow v4
 # Edison starts Claude by commenting @claude: Deploy Agent comments on the
 # issue, and later notes are sent as a comment on the ticket's pull request.
 # Edison adds this file to an app as .github/workflows/claude.yml through
@@ -56,7 +56,7 @@ jobs:
           clone_ref FamilyTree FamilyTree
           clone_ref ierne-snooker ierne-snooker
           clone_ref Edison Edison
-          clone_ref CrossGunsSnooker PubliiCrossguns
+          clone_ref CrossGunsSnooker CrossGunsSnooker
 
       - uses: anthropics/claude-code-action@v1
         with:
@@ -75,7 +75,7 @@ jobs:
             app; read it before you start. ../cursor-sites-shared/ holds the
             pattern specs, synced UI code and skills (also installed as
             skills), and ../FamilyTree, ../ierne-snooker, ../Edison and
-            ../PubliiCrossguns are reference apps. When the ticket names a
+            ../CrossGunsSnooker are reference apps. When the ticket names a
             shared pattern, use its skill. Everything outside this
             repository is read-only: change and commit only this
             repository, and if the ticket needs a change to shared code,

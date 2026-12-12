@@ -4,7 +4,7 @@ With Claude selected, Deploy Agent comments `@claude` on the issue, and later no
 
 ## Shared conventions
 
-The runner only checks out the app, so before Claude starts, the workflow rebuilds the local `C:\CursorSites` layout around it. It clones the public `ZarleyLtd/cursor-sites-shared` repo beside the app, copies that repo's `CLAUDE.md` to the parent folder (where Claude Code picks it up, as it does locally), and installs `cursor-sites-shared/skills/` as Claude skills. It also clones the reference apps the skills point at: FamilyTree, ierne-snooker, Edison and CrossGunsSnooker (as `PubliiCrossguns`). The prompt tells Claude to treat all of those as read-only.
+The runner only checks out the app, so before Claude starts, the workflow rebuilds the local `C:\CursorSites` layout around it. It clones the public `ZarleyLtd/cursor-sites-shared` repo beside the app, copies that repo's `CLAUDE.md` to the parent folder (where Claude Code picks it up, as it does locally), and installs `cursor-sites-shared/skills/` as Claude skills. It also clones the reference apps the skills point at: FamilyTree, ierne-snooker, Edison and CrossGunsSnooker. The prompt tells Claude to treat all of those as read-only.
 
 Changes to the shared rules or skills reach cloud runs only after they are **pushed** to `cursor-sites-shared`.
 
