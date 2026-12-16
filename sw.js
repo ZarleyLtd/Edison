@@ -1,4 +1,4 @@
-var CACHE = 'edison-shell-v5';
+var CACHE = 'edison-shell-v6';
 var SHELL = [
   './',
   './index.html',
